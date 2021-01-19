@@ -1,4 +1,4 @@
-#Bienvenidos a la wiki del proyecto TestingWiki!
+### Bienvenidos a la wiki del proyecto TestingWiki!
 
 Aqui probaremos la creación de páginas wiki
 
