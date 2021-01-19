@@ -7,3 +7,5 @@ Aqui probaremos la creación de páginas wiki
 _holax2_
 
 `holax3`
+
+para saber los pasos de instalación del videojuego puedes visitar este [enlace](instalación)
